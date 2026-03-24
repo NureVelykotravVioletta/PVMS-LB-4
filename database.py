@@ -1,7 +1,7 @@
 from pymongo import MongoClient
 from datetime import datetime
 
-MONGO_URI = "mongodb+srv://violettavelykotrav:cjPRnLNwXqOIJtZn@cluster0.f3s89ay.mongodb.net/"
+MONGO_URI = ""
 
 client = MongoClient(MONGO_URI)
 db = client["schedule_bot"]

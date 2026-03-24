@@ -11,7 +11,7 @@ from telegram.ext import (
 
 from database import add_user, get_users_count
 
-TOKEN = "8707578530:AAEds4p6-Tyi5rRJ7Tzi6CHKaEYPzwh4MSY"
+TOKEN = ""
 
 SCHEDULE = {
     "Monday": [
